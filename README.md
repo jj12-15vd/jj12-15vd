@@ -3,6 +3,7 @@
 - 🌱 I’m currently learning PY and JS Technologies
 ---
 **Tech Stack**
+---
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,ts,c,java,py,fastapi,mysql,postgres,linux&perline=6)](https://skillicons.dev)
 
 
