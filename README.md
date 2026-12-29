@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @jj12-15vd
-- 👀 I dream of being a well rounded software developer! 
-- 🌱 I’m currently learning PY and JS Technologies
+- 👀 I dream of being a backend dev or a DevOps engineer! 
+- 🌱 I’m currently learning Python and Java Technologies
 ---
 **Tech Stack**
 ---
